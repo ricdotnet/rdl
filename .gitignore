@@ -4,3 +4,4 @@ language
 language*
 cmake-build-debug
 build
+.cache

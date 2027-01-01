@@ -54,7 +54,7 @@ int main(const int argc, char **argv)
 {
   if (argc < 2)
   {
-    std::cout << "Usage: ./language <file>\n";
+    std::cout << "Usage: ./rdl <file>\n";
     return 1;
   }
 

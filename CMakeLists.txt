@@ -15,10 +15,10 @@ file(GLOB_RECURSE SRC_FILES
         "src/*.cpp"
 )
 
-# Match your TARGET = language
-add_executable(language ${SRC_FILES})
+# Match your TARGET = rdl
+add_executable(rdl ${SRC_FILES})
 
 # Match your Makefile warning flags (-Wall -Wextra)
 if (NOT MSVC)
-    target_compile_options(language PRIVATE -Wall -Wextra)
+    target_compile_options(rdl PRIVATE -Wall -Wextra)
 endif ()
